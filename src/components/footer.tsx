@@ -13,7 +13,7 @@ const FOOTER_LINKS = [
 
 export function Footer() {
   return (
-    <footer className="mt-24 border-t border-line bg-surface-subtle">
+    <footer className="mt-0 border-t border-line bg-surface-subtle">
       <Container className="flex flex-col gap-4 py-10 text-sm text-ink-secondary md:flex-row md:items-center md:justify-between">
         <p>© 2026 HobbyFind</p>
         <nav aria-label="하단 링크" className="flex gap-6">
