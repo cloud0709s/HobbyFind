@@ -48,11 +48,17 @@ export function HobbyCard({ hobby, isBookmarked, onBookmarkedChange }: HobbyCard
           CATEGORY_THUMBNAIL[hobby.category],
         )}
       >
-        <img
-          src={getHobbyImageUrl(hobby.id)}
-          alt={`${hobby.name} 예시 사진`}
-          className="h-full w-full object-cover transition-transform duration-200 ease-out group-hover:scale-105 motion-reduce:transform-none"
-        />
+        <div className="h-full w-full origin-center transition-transform duration-200 ease-out group-hover:scale-105 motion-reduce:transform-none">
+          <img
+            src={getHobbyImageUrl(hobby.id)}
+            alt={`${hobby.name} 예시 사진`}
+            width={960}
+            height={640}
+            loading="eager"
+            decoding="async"
+            className="h-full w-full object-cover"
+          />
+        </div>
         <BookmarkButton
           hobbyId={hobby.id}
           isBookmarked={isBookmarked}
